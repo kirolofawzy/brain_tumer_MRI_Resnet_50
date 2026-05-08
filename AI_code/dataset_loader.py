@@ -9,7 +9,7 @@ from data_augmentation import (
 
 # Define paths relative to this script
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-DATASET_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, "..", "dataset_70_15_15"))
+DATASET_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, "..", "dataset_split"))
 
 # Load datasets
 train_dataset = ImageFolder(
